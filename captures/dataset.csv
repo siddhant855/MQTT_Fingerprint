@@ -1,0 +1,11 @@
+topic,device,device_version,broker,qos,payload_type,payload_len,payload_entropy,topic_depth,inter_arrival,has_temperature,has_power,msg_type
+,Unknown,unknown,unknown,0,TEXT,0,0.0,0,0.0,0,0,1
+,Unknown,unknown,unknown,0,TEXT,0,0.0,0,0.003857135772705078,0,0,2
+,Unknown,unknown,unknown,0,TEXT,0,0.0,0,0.025490999221801758,0,0,1
+,Unknown,unknown,unknown,0,TEXT,0,0.0,0,0.0004119873046875,0,0,2
+,Unknown,unknown,unknown,0,TEXT,0,0.0,0,0.07481908798217773,0,0,1
+,Unknown,unknown,unknown,0,TEXT,0,0.0,0,0.0002410411834716797,0,0,2
+,Unknown,unknown,unknown,0,TEXT,0,0.0,0,0.11173105239868164,0,0,1
+,Unknown,unknown,unknown,0,TEXT,0,0.0,0,8.606910705566406e-05,0,0,2
+,Unknown,unknown,unknown,0,TEXT,0,0.0,0,0.05572700500488281,0,0,1
+,Unknown,unknown,unknown,0,TEXT,0,0.0,0,0.00010395050048828125,0,0,2
